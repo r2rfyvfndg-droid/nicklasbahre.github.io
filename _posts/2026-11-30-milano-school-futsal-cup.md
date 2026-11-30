@@ -20,7 +20,7 @@ L'obiettivo è creare un appuntamento sportivo capace di unire competizione, agg
 
 ## Da Milano a tutta Italia
 
-Il progetto nasce con una visione ambiziosa. Milano rappresenta il punto di partenza di un percorso che, nelle intenzioni dell'organizzazione, potrebbe coinvolgere progressivamente tutta la Lombardia, fino a dare vita a una competizione di dimensione nazionale.
+Il progetto, ideato e promosso da **Alessandro Convertini**, nasce con una visione ambiziosa. Milano rappresenta il punto di partenza di un percorso che, nelle intenzioni del suo fondatore, potrebbe coinvolgere progressivamente tutta la Lombardia, fino a dare vita a una competizione di dimensione nazionale.
 
 Un'iniziativa in fase di sviluppo, ma con un'identità precisa e la volontà di diventare un punto di riferimento per il calcio scolastico italiano.
 
