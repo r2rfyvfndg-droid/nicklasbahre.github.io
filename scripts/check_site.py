@@ -41,13 +41,13 @@ for file in files:
         assert target.is_file(),(file,url)
         if item.name=='img':assert item.get('width') and item.get('height'),(file,url)
     if '/notizie/' in str(file):
-        assert soup.select_one('[data-comments-article]'),file
-        assert 'Nome (es. Peppino)' in text,file
+        assert not soup.select_one('[data-comments-article], #commenti'),file
+        assert soup.select_one('.share-bar'),file
         assert soup.select_one('.article-cover'),file
     checked+=1
 home=BeautifulSoup((root/'index.html').read_text(),'html.parser')
 assert home.select_one('meta[name="description"]')['content']=='Nicklas News: notizie, opinioni e satira sul calcio di Nicklas Bahre. Inter, Serie A e Nazionali raccontate con ironia e passione nerazzurra.'
-print(f'PASS: {checked} pages, metadata, JSON-LD, canonical, local images, internal links, headings, comments')
+print(f'PASS: {checked} pages, metadata, JSON-LD, canonical, local images, internal links, headings, article layout')
 
 error=BeautifulSoup((root/'404.html').read_text(),'html.parser')
 assert error.select_one('meta[name="robots"]')['content']=='noindex,follow'

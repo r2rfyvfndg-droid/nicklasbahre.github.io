@@ -11,8 +11,6 @@ author: Nicklas Bahre
 satire: false
 ---
 
-*Contenuto promozionale con link affiliato. Nicklas News può ricevere una commissione sugli acquisti idonei effettuati tramite i collegamenti a Sorare.*
-
 Ci sono persone che ogni domenica passano due ore davanti alla televisione a spiegare a un allenatore professionista come dovrebbe fare il proprio lavoro. Gente che non ha mai allenato nemmeno una squadra di pulcini, ma sa perfettamente quando effettuare una sostituzione, chi dovrebbe giocare titolare e quale modulo utilizzare.
 
 Io naturalmente faccio parte di questa categoria. Anzi, probabilmente ne sono uno degli esponenti peggiori.
@@ -144,9 +142,5 @@ Anzi, considerando certe opinioni calcistiche che leggo quotidianamente, ho dei 
 Però almeno, per una volta, sarà possibile verificare se dietro tutte quelle certezze ci sia effettivamente qualche competenza.
 
 E se fate schifo, non potrete nemmeno dare la colpa all'allenatore.
-
-**[SCOPRI SORARE E INIZIA A GIOCARE](https://sorare.pxf.io/c/7902118/878695/12209)**
-
-*Pubblicità — link affiliato. Le regole e i premi possono cambiare: consultate le condizioni aggiornate su Sorare prima di effettuare acquisti.*
 
 **Nicklas Bahre — Nicklas News**

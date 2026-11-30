@@ -6,7 +6,6 @@ category: Inter
 date: 2026-09-24 12:00:00 +0200
 image: /stankovic.jpeg.PNG
 permalink: /notizie/stankovic-ruolo-inter/
-reaction_id: /articolo/stankovic-ruolo-inter
 ---
 
 Chiariamo subito il titolo: «zingaro» si riferisce soltanto alla ricerca di un ruolo in campo. Aleksandar Stanković è tornato all’Inter dopo una stagione in cui al Club Brugge aveva trovato spazio, continuità e apprezzamenti. A Milano, invece, sembra cercare una casella libera in un centrocampo dove le sedie sono già tutte occupate.

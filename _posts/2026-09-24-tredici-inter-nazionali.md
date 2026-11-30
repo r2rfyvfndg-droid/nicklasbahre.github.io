@@ -6,7 +6,6 @@ category: "Inter"
 date: "2026-09-24 12:00:00 +0200"
 image: "/inter-convocati.jpeg.PNG"
 permalink: "/notizie/tredici-inter-nazionali/"
-reaction_id: "/articolo/tredici-inter-nazionali"
 ---
 
 Il campionato si ferma e tredici giocatori dell’Inter partono con le rispettive nazionali. Tra loro ci sono Barella, Bastoni, Dimarco e Pio Esposito, convocati dall’Italia, ma di questo penso non freghi nulla a nessuno.

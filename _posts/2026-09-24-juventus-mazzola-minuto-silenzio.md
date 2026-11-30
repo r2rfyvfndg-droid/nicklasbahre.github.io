@@ -7,7 +7,6 @@ category: "Serie A"
 date: "2026-09-24 12:00:00 +0200"
 image: "/mazzola.jpeg.PNG"
 permalink: "/notizie/juventus-mazzola-minuto-silenzio/"
-reaction_id: "/articolo/juventus-mazzola-minuto-silenzio"
 ---
 
 Prima di Juventus-Atalanta, all’Allianz Stadium viene osservato il minuto di silenzio disposto dalla FIGC in memoria di Sandro Mazzola, scomparso a 83 anni. Ma non tutto lo stadio decide di partecipare allo stesso modo.

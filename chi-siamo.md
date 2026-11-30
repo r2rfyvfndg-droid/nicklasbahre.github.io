@@ -25,10 +25,4 @@ Per proporre una collaborazione editoriale o uno spazio pubblicitario, il contat
 
 Indica il nome dell’azienda, il sito, il tipo di proposta e il periodo previsto. Formati, disponibilità ed eventuale compenso vengono concordati caso per caso. Le eventuali pubblicazioni sponsorizzate saranno indicate chiaramente.
 
-## La parola ai lettori
-
-Puoi commentare con un nickname, senza registrazione né email. I commenti vengono pubblicati subito; spam, minacce e contenuti offensivi possono essere rimossi successivamente. Il nickname non è un’identità verificata e il nome della redazione è riservato.
-
-Il browser può ricordare il nickname sul dispositivo. Evita di inserire nei commenti informazioni personali che non desideri rendere pubbliche.
-
 [Leggi gli ultimi articoli](/#notizie) · [Segui Nicklas Bahre su X](https://x.com/nicklasbahre)

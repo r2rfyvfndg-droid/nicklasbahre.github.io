@@ -6,7 +6,6 @@ category: "Inter"
 date: "2026-09-24 12:00:00 +0200"
 image: "/akanji.jpeg.PNG"
 permalink: "/notizie/akanji-senza-treccine/"
-reaction_id: "/articolo/akanji-senza-treccine"
 ---
 
 C’è un problema all’Inter di cui nessuno sembra avere il coraggio di parlare. Non riguarda il modulo, gli allenamenti o la condizione fisica. È molto più grave: Manuel Akanji si è tolto le treccine.
