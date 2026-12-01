@@ -455,6 +455,18 @@
     "social_height": 675,
     "social_type": "image/jpeg"
   },
+  "/pallone.napoli.PNG": {
+    "src": "/assets/covers/pallone-napoli-84ae4d6c1135-960.webp",
+    "large": "/assets/covers/pallone-napoli-84ae4d6c1135-1600.webp",
+    "small": "/assets/covers/pallone-napoli-84ae4d6c1135-480.webp",
+    "srcset": "/assets/covers/pallone-napoli-84ae4d6c1135-480.webp 480w, /assets/covers/pallone-napoli-84ae4d6c1135-960.webp 960w, /assets/covers/pallone-napoli-84ae4d6c1135-1600.webp 1600w",
+    "social": "/assets/covers/pallone-napoli-84ae4d6c1135-social.jpg",
+    "width": 1600,
+    "height": 900,
+    "social_width": 1200,
+    "social_height": 675,
+    "social_type": "image/jpeg"
+  },
   "/partner.PNG": {
     "src": "/assets/covers/partner-2b1fb447935b-960.webp",
     "large": "/assets/covers/partner-2b1fb447935b-1600.webp",
