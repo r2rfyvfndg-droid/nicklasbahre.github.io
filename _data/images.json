@@ -239,6 +239,18 @@
     "social_height": 675,
     "social_type": "image/jpeg"
   },
+  "/intervista.PNG": {
+    "src": "/assets/covers/intervista-58103f0ccb00-960.webp",
+    "large": "/assets/covers/intervista-58103f0ccb00-1600.webp",
+    "small": "/assets/covers/intervista-58103f0ccb00-480.webp",
+    "srcset": "/assets/covers/intervista-58103f0ccb00-480.webp 480w, /assets/covers/intervista-58103f0ccb00-960.webp 960w, /assets/covers/intervista-58103f0ccb00-1600.webp 1600w",
+    "social": "/assets/covers/intervista-58103f0ccb00-social.jpg",
+    "width": 1600,
+    "height": 900,
+    "social_width": 1200,
+    "social_height": 675,
+    "social_type": "image/jpeg"
+  },
   "/italia-francia.PNG": {
     "src": "/assets/covers/italia-francia-a9d9770559a5-960.webp",
     "large": "/assets/covers/italia-francia-a9d9770559a5-1600.webp",
