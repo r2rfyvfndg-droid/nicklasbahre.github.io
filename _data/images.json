@@ -143,6 +143,18 @@
     "social_height": 675,
     "social_type": "image/jpeg"
   },
+  "/frosinone.PNG": {
+    "src": "/assets/covers/frosinone-b0bff1b32ee0-960.webp",
+    "large": "/assets/covers/frosinone-b0bff1b32ee0-1600.webp",
+    "small": "/assets/covers/frosinone-b0bff1b32ee0-480.webp",
+    "srcset": "/assets/covers/frosinone-b0bff1b32ee0-480.webp 480w, /assets/covers/frosinone-b0bff1b32ee0-960.webp 960w, /assets/covers/frosinone-b0bff1b32ee0-1600.webp 1600w",
+    "social": "/assets/covers/frosinone-b0bff1b32ee0-social.jpg",
+    "width": 1600,
+    "height": 900,
+    "social_width": 1200,
+    "social_height": 675,
+    "social_type": "image/jpeg"
+  },
   "/gemellaggi-nerazzurri.webp": {
     "src": "/assets/covers/gemellaggi-nerazzurri-996affeaaf2c-960.webp",
     "large": "/assets/covers/gemellaggi-nerazzurri-996affeaaf2c-1600.webp",
