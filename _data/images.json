@@ -35,6 +35,18 @@
     "social_height": 675,
     "social_type": "image/jpeg"
   },
+  "/bocafake.JPEG": {
+    "src": "/assets/covers/bocafake-8cd880811902-960.webp",
+    "large": "/assets/covers/bocafake-8cd880811902-1600.webp",
+    "small": "/assets/covers/bocafake-8cd880811902-480.webp",
+    "srcset": "/assets/covers/bocafake-8cd880811902-480.webp 480w, /assets/covers/bocafake-8cd880811902-960.webp 960w, /assets/covers/bocafake-8cd880811902-1600.webp 1600w",
+    "social": "/assets/covers/bocafake-8cd880811902-social.jpg",
+    "width": 1600,
+    "height": 900,
+    "social_width": 1200,
+    "social_height": 675,
+    "social_type": "image/jpeg"
+  },
   "/calafiori.PNG": {
     "src": "/assets/covers/calafiori-0cff4f3d35c3-960.webp",
     "large": "/assets/covers/calafiori-0cff4f3d35c3-1600.webp",
