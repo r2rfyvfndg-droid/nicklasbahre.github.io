@@ -131,6 +131,18 @@
     "social_height": 675,
     "social_type": "image/jpeg"
   },
+  "/difesafrosinone.PNG": {
+    "src": "/assets/covers/difesafrosinone-765c084a267f-960.webp",
+    "large": "/assets/covers/difesafrosinone-765c084a267f-1600.webp",
+    "small": "/assets/covers/difesafrosinone-765c084a267f-480.webp",
+    "srcset": "/assets/covers/difesafrosinone-765c084a267f-480.webp 480w, /assets/covers/difesafrosinone-765c084a267f-960.webp 960w, /assets/covers/difesafrosinone-765c084a267f-1600.webp 1600w",
+    "social": "/assets/covers/difesafrosinone-765c084a267f-social.jpg",
+    "width": 1600,
+    "height": 900,
+    "social_width": 1200,
+    "social_height": 675,
+    "social_type": "image/jpeg"
+  },
   "/diouf.PNG": {
     "src": "/assets/covers/diouf-205d9a56f01d-960.webp",
     "large": "/assets/covers/diouf-205d9a56f01d-1600.webp",
