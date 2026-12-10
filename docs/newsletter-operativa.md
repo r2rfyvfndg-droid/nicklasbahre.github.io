@@ -1,6 +1,6 @@
 # Newsletter — piano operativo (anteprima, non inviare)
 ## Prima dell'attivazione
-- Confermare la pubblicazione Substack, disattivazione pagamenti/pledges e copiare il codice ufficiale da Settings > Growth features. Impostare newsletter.embed_url e newsletter.subscribe_url in _config.yml soltanto dopo verifica del dominio e del modulo ufficiale.
+- Pubblicazione verificata pubblicamente: https://nicklasbahre.substack.com/ ; embed e subscribe ufficiali sono configurati. Accedere a Settings > Growth features per verificare il codice, le impostazioni di pagamento/pledges e il flusso di conferma; non pubblicare prima dei test.
 - Verificare la conferma email, eventuale double opt-in, consenso, informativa e disiscrizione con un indirizzo di test autorizzato; non importare né contattare gli iscritti esistenti senza approvazione.
 - Configurare welcome email in Substack Settings; nessuna chiave nel repository.
 - Completare l'informativa con ruoli, conservazione, trasferimenti, strumenti tecnici e revisione del titolare/professionista.
