@@ -5,7 +5,7 @@ import sys,json
 from bs4 import BeautifulSoup
 from PIL import Image
 root=Path(sys.argv[1] if len(sys.argv)>1 else '_site')
-files=[root/'index.html',root/'chi-siamo/index.html',root/'404.html',*root.glob('notizie/*/index.html'),root/'stankovic.html']
+files=[root/'index.html',root/'chi-siamo/index.html',root/'newsletter/index.html',root/'privacy/index.html',root/'404.html',*root.glob('notizie/*/index.html'),root/'stankovic.html']
 checked=0
 for file in files:
     text=file.read_text(); soup=BeautifulSoup(text,'html.parser')
@@ -66,3 +66,31 @@ for url in locations:
     assert 'noindex' not in page.select_one('meta[name="robots"]')['content'],url
     assert page.select_one('link[rel="canonical"]')['href']==url,url
 print(f'PASS: custom 404, noindex and {len(locations)} unique canonical sitemap URLs')
+
+# Verify the newsletter on built pages without creating subscriptions.
+import subprocess
+subprocess.run(['node','--check',str(root/'assets/newsletter.js')],check=True)
+embed='https://nicklasbahre.substack.com/embed'
+subscribe='https://nicklasbahre.substack.com/subscribe'
+newsletter_pages=[(root/'index.html','home'),(root/'newsletter/index.html','page')]+[(p,'article') for p in root.glob('notizie/*/index.html')]
+for file,placement in newsletter_pages:
+    page=BeautifulSoup(file.read_text(),'html.parser')
+    sections=page.select('.nn-newsletter--'+placement)
+    assert len(sections)==1,(file,'Missing or duplicate newsletter section')
+    section=sections[0]
+    assert section.select_one('button[data-nn-embed]')['data-nn-embed']==embed,file
+    assert section.select_one('a[href="'+subscribe+'"]'),file
+    assert section.select_one('a[href="/privacy/"]'),file
+    assert not section.select('iframe, form, input[type="email"]'),(file,'Third-party embed must load only on request')
+    assert page.select_one('footer a[href="/newsletter/"]'),file
+    assert page.select_one('script[src^="/assets/newsletter.js"]'),file
+    assert page.select_one('link[href^="/assets/newsletter.css"]'),file
+    banner=page.select_one('[data-nn-banner]')
+    if placement=='page': assert banner is None,file
+    else: assert banner and banner.has_attr('hidden') and banner.select_one('a[href="/newsletter/"]') and banner.select_one('button[aria-label]'),file
+menu=(root/'menu.js').read_text()
+assert 'href="/newsletter/"' in menu,'Newsletter missing in menu'
+assert 'https://nicklasnews.it/newsletter/' in locations
+assert 'https://nicklasnews.it/privacy/' in locations
+assert not (root/'docs/newsletter-operativa.md').exists(),'Internal playbook must not be deployed'
+print(f'PASS: official Substack links, consent notice, on-demand embed, footer, banner and menu on {len(newsletter_pages)} built pages; newsletter JS syntax')
