@@ -32,5 +32,5 @@ exclude:
   - README.md
 
 newsletter:
-  embed_url: https://nicklasbahre.substack.com/embed
+  embed_url: https://nicklasbahre.substack.com/embed?transparent=1
   subscribe_url: https://nicklasbahre.substack.com/subscribe
