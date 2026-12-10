@@ -6,6 +6,7 @@
 {% include share.html %}
 <figure class="article-figure">{% capture cover_alt %}Copertina illustrativa IA: {{ page.title }}{% endcapture %}{% include image.html source=page.image alt=cover_alt eager=true class='article-cover' sizes='(max-width: 900px) calc(100vw - 32px), 860px' %}<figcaption>{{ page.cover_disclaimer | default: site.cover_disclaimer | escape }}</figcaption></figure>
 <article class="article-body">{{ content }}</article>
+{% include newsletter.html placement="article" %}
 {% include share.html %}
 {% assign related = site.posts | where: 'category', page.category %}
 <section class="related" aria-label="Altri articoli" data-nosnippet><div class="section-heading"><h2>CONTINUA A LEGGERE</h2><span class="section-line"></span></div><div class="related-grid">
