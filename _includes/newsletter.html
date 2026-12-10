@@ -1,0 +1,19 @@
+<section class="nn-newsletter nn-newsletter--{{ include.placement | default: 'article' }}" aria-labelledby="newsletter-{{ include.placement | default: 'article' }}-title">
+<div class="nn-newsletter-copy"><p class="eyebrow">IL CALCIO SECONDO BAHRE · NEWSLETTER GRATUITA</p>
+<h2 id="newsletter-{{ include.placement | default: 'article' }}-title">Il calcio è una cosa seria. <span>O quasi.</span></h2>
+<p>Satira, opinioni, Inter e tutte le assurdità del calcio italiano. Direttamente nella tua casella di posta.</p></div>
+<div class="nn-newsletter-signup">
+{% if site.newsletter.embed_url and site.newsletter.subscribe_url %}
+<p class="nn-signup-note">Inserendo il tuo indirizzo nel modulo Substack chiedi di ricevere la newsletter. Leggi l’<a href="/privacy/">informativa privacy</a> e l’<a href="https://substack.com/privacy">informativa Substack</a>.</p>
+{% if include.placement == 'page' %}
+<a class="button nn-button" href="{{ site.newsletter.subscribe_url | escape }}">Iscriviti gratuitamente su Substack</a>
+{% else %}
+<button type="button" class="button nn-button" data-nn-embed="{{ site.newsletter.embed_url | escape }}">Apri il modulo di iscrizione</button>
+<a class="nn-fallback" href="{{ site.newsletter.subscribe_url | escape }}">Iscriviti gratuitamente su Substack</a>
+{% endif %}
+{% else %}
+<p class="nn-pending">Iscrizioni non ancora aperte in questa anteprima.</p>
+{% unless include.placement == 'page' %}<a class="button nn-button" href="/newsletter/">Scopri la newsletter</a>{% endunless %}
+{% endif %}
+<p class="nn-signup-note">Zero spam. Zero costi. Disiscriviti quando vuoi.</p>
+</div></section>
