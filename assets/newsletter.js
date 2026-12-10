@@ -1,17 +1,10 @@
 (() => {
-  // A third-party iframe is only requested after an explicit user action.
+  // Navigate directly to the official subscription page; embedded frames can fail in iOS webviews.
   document.querySelectorAll('[data-nn-embed]').forEach(button => {
     button.addEventListener('click', () => {
-      let url;
-      try { url = new URL(button.dataset.nnEmbed); } catch { return; }
-      if (url.protocol !== 'https:' || !url.hostname.endsWith('.substack.com') || url.pathname !== '/embed') return;
-      const frame = document.createElement('iframe');
-      frame.title = 'Iscrizione alla newsletter tramite Substack';
-      frame.src = url.href;
-      frame.referrerPolicy = 'strict-origin-when-cross-origin';
-      button.replaceWith(frame);
-      frame.focus();
-    }, {once:true});
+      const link = button.parentElement.querySelector('.nn-fallback');
+      if (link) location.assign(link.href);
+    });
   });
   const banner = document.querySelector('[data-nn-banner]');
   if (!banner || /^\/(newsletter|privacy)\/?$/.test(location.pathname)) return;
