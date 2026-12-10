@@ -6,7 +6,8 @@ permalink: /
 {% include header.html %}
 {% assign posts = site.posts | where_exp: 'post', 'post.archived != true' %}
 <main id="contenuto" class="home-main">
-<section class="home-intro"><p class="eyebrow">INTER. CALCIO. SATIRA.</p><h1>IL CALCIO SPIEGATO DA <span>BAHRE.</span></h1><p class="site-description">{{ site.description | escape }}</p></section>
+<section class="home-intro"><p class="eyebrow">INTER. CALCIO. SATIRA.</p><h1>Il calcio è una cosa seria. <span>O quasi.</span></h1><p class="site-description">{{ site.description | escape }}</p></section>
+{% include newsletter.html placement="home" %}
 <div class="home-layout">
 <div class="news-column">
 <section id="argomenti" class="discover" aria-label="Cerca ed esplora gli articoli">
