@@ -29,3 +29,7 @@ exclude:
   - comments/wrangler.toml
   - comments/wrangler.toml.example
   - README.md
+
+newsletter:
+  embed_url: https://nicklasbahre.substack.com/embed
+  subscribe_url: https://nicklasbahre.substack.com/subscribe
