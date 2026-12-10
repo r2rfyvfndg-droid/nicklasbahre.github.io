@@ -70,7 +70,7 @@ print(f'PASS: custom 404, noindex and {len(locations)} unique canonical sitemap 
 # Verify the newsletter on built pages without creating subscriptions.
 import subprocess
 subprocess.run(['node','--check',str(root/'assets/newsletter.js')],check=True)
-embed='https://nicklasbahre.substack.com/embed'
+embed='https://nicklasbahre.substack.com/embed?transparent=1'
 subscribe='https://nicklasbahre.substack.com/subscribe'
 newsletter_pages=[(root/'index.html','home'),(root/'newsletter/index.html','page')]+[(p,'article') for p in root.glob('notizie/*/index.html')]
 for file,placement in newsletter_pages:
