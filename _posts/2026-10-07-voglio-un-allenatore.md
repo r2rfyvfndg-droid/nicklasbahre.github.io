@@ -5,10 +5,6 @@ date: 2026-10-07 12:05:00 +0200
 category: Inter
 topics: [Calcio, Inter, Chivu, Editoriale]
 image: /miracolato.PNG
-social_image: /miracolato.PNG?v=1
-social_image_type: image/png
-social_image_width: 1536
-social_image_height: 864
 description: "Chivu ha ricompattato lo spogliatoio, ma quanto ha davvero aggiunto tatticamente all’Inter? L’editoriale di Nicklas Bahre."
 excerpt: "I risultati ci sono, ma il dubbio resta: quanto di questa Inter è davvero di Chivu e quanto vive ancora di qualità e automatismi costruiti negli anni?"
 author: Nicklas Bahre
