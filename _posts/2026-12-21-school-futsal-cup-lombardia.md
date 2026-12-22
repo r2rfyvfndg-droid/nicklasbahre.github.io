@@ -45,6 +45,6 @@ Sarà il tempo a dirci fin dove riuscirà ad arrivare Alessandro Convertini. Nel
 
 Nicklas News, in qualità di media partner principale, continuerà a seguire e raccontare l'evoluzione della School Futsal Cup.
 
-**Instagram ufficiale:** [@schoolfutsalcup](https://www.instagram.com/schoolfutsalcup/)
+**Instagram ufficiale:** [@school.futsal.cup](https://www.instagram.com/school.futsal.cup/)
 
 *Nicklas Bahre — Nicklas News*
