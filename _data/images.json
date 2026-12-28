@@ -1,4 +1,16 @@
 {
+  "/Floriani-Mussolini-Nicklas-News.jpg": {
+    "src": "/assets/covers/floriani-mussolini-nicklas-news-541ec1e7a75a-960.webp",
+    "large": "/assets/covers/floriani-mussolini-nicklas-news-541ec1e7a75a-1600.webp",
+    "small": "/assets/covers/floriani-mussolini-nicklas-news-541ec1e7a75a-480.webp",
+    "srcset": "/assets/covers/floriani-mussolini-nicklas-news-541ec1e7a75a-480.webp 480w, /assets/covers/floriani-mussolini-nicklas-news-541ec1e7a75a-960.webp 960w, /assets/covers/floriani-mussolini-nicklas-news-541ec1e7a75a-1600.webp 1600w",
+    "social": "/assets/covers/floriani-mussolini-nicklas-news-541ec1e7a75a-social.jpg",
+    "width": 1600,
+    "height": 900,
+    "social_width": 1200,
+    "social_height": 675,
+    "social_type": "image/jpeg"
+  },
   "/abu-farchi-esultanza.webp": {
     "src": "/assets/covers/abu-farchi-esultanza-e7e0d6454ae8-960.webp",
     "large": "/assets/covers/abu-farchi-esultanza-e7e0d6454ae8-1600.webp",
